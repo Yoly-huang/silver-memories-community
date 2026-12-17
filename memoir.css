@@ -1,0 +1,87 @@
+:root{--memoir-nav:76px}
+[hidden]{display:none!important}
+.btn,.back,.tab,.seg button,.chat-input .ib,.chat-input .send{min-height:44px}
+.btn,.back,.seg button,.topic{font-size:15px}
+:where(button,input,textarea,select):focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.tab{font-size:14px;color:var(--ink2)}
+.hero p,.create-hero p{font-size:16px;max-width:none;line-height:1.55}
+.hero h2{margin-bottom:10px}
+.home-paths{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.home-paths .btn{padding:9px 5px;min-height:48px;font-size:15px}
+.home-paths .btn:focus-visible{outline-color:#fff}
+.mode p,.act-info .row2,.gstory p,.group-story p,.quote .qbody p,.mv-quote,.ai-note p,.story-text{font-size:16px;line-height:1.65}
+.tl-date,.field>label,.section-title small{font-size:14px}
+.field :is(input,select,textarea),.chat-input input,.gc-input input{font-size:16px;min-height:44px}
+.msg .bubble,.msg.ai .bubble,.gchat .msg .bubble{font-size:16px;line-height:1.6;overflow-wrap:anywhere}
+.msg .who,.gchat .msg .who{font-size:13px;color:var(--ink2)}
+#tab-chat{bottom:calc(var(--memoir-nav) + var(--memoir-chat-bar,68px));padding-bottom:0}
+.chat-body{min-height:0;padding-bottom:16px}
+.chat-input .bar{min-height:44px}
+.chat-input input{height:44px}
+.chat-input .ib,.chat-input .send{width:44px;height:44px}
+.chat-input .tip-line{display:none}
+.create-hub{padding:4px 16px 18px}
+.record-grid{display:grid;gap:10px}
+.record-link,.memo-list-item{border:1px solid var(--line);width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:var(--paper2);color:var(--ink);font:inherit;padding:13px;border-radius:14px;cursor:pointer}
+.record-link strong,.memo-list-item strong{display:block;font-size:16px;line-height:1.35}
+.record-link small,.memo-list-item small{display:block;color:var(--ink2);font-size:14px;line-height:1.45;margin-top:4px}
+.record-link .mi{flex:none}
+.record-link .mi svg{width:20px;height:20px}
+.record-link .mi{display:grid;place-items:center;width:40px;height:40px;background:var(--paper3);color:var(--red);border-radius:10px}
+.record-link.record-main{background:#fff5e8;border-color:#cead90}
+.memoir-gm{color:inherit;font:inherit;width:100%;text-align:left;cursor:pointer}
+.record-topics{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.record-topics .topic{min-height:44px;border:1px solid var(--line);color:var(--ink);background:var(--paper2);cursor:pointer}
+.create-hub h2{font-size:19px;margin:20px 0 10px}
+.create-hub .record-intro{font-size:16px;color:var(--ink2);margin:8px 0 14px;line-height:1.55}
+#sub-memoir{z-index:46}
+#sub-memoir .detail-head{padding-bottom:12px}
+#sub-memoir p{line-height:1.65}
+.memo-body{padding:0 16px 26px;font-size:16px;overflow-wrap:anywhere}
+.memo-body .card{padding:14px;margin-bottom:12px}
+.memo-body h2{font-family:var(--serif);font-size:19px;margin:0 0 8px}
+.memo-body .muted,.memo-meta,.memo-brief{font-size:14px;line-height:1.55;color:var(--ink2)}
+.memo-body .memo-brief{margin:0 0 12px}
+.memo-body label:not(.memo-check){display:block;font-weight:650;margin:0 0 6px}
+.memo-body :is(input:not([type=checkbox],[type=radio],[type=file]),select,textarea){display:block;width:100%;border:1px solid var(--line);background:var(--paper2);color:var(--ink);border-radius:10px;min-height:44px;padding:10px;font:inherit;margin:0 0 14px}
+.memo-body textarea{min-height:116px;resize:vertical}
+.memo-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.memo-actions .btn{flex:1 1 auto}
+.memo-body .btn{font-size:16px;padding:9px 13px}
+.memo-body .btn.ghost,.memo-body .media-choose{color:var(--ink);background:var(--paper2)}
+.media-choose{border:1px dashed var(--red);width:100%;margin-bottom:6px}
+.memo-notice{border-radius:10px;background:var(--paper3);padding:10px 12px;margin:0 0 10px}
+.memo-error{font-size:15px;font-weight:600;color:var(--red);min-height:24px;margin:5px 0}
+.memo-files{display:grid;gap:10px;margin:10px 0}
+.memo-file{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper2)}
+.memo-file :is(img,video,iframe){display:block;width:100%;max-height:320px;object-fit:contain;background:#2c2825;border:0}
+.memo-file figcaption{padding:8px 10px;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:6px;overflow-wrap:anywhere}
+.memo-file img[data-cover]{max-height:240px;object-fit:cover}
+.memo-file .btn{padding:4px 10px;flex:none}
+.memo-work-list{display:grid;gap:9px}
+.memo-list-item{min-height:74px}
+.memo-cover{width:64px;height:56px;flex:0 0 64px;object-fit:cover;border-radius:8px;background:var(--paper3);display:grid;place-items:center;font-size:15px;color:var(--ink2)}
+.memo-copy{white-space:pre-wrap;font:16px/1.8 var(--serif);margin:12px 0}
+.memo-check{display:flex;align-items:center;gap:8px;padding:8px 0;min-height:44px;line-height:1.45;font-size:16px}
+.memo-check input{width:20px;height:20px;flex:none;accent-color:var(--red)}
+.memo-body fieldset{border:0;padding:0;margin:0 0 14px}
+.memo-body legend{font-weight:650;padding:0}
+.memo-parts article{padding:13px 0;border-top:1px solid var(--line)}
+.memo-parts article p{margin:6px 0}
+.memo-parts article button{margin-top:6px}
+.memo-service .memo-actions{margin-bottom:0}
+.memoir-status{padding:0 18px 14px;font-size:14px;color:var(--ink2)}
+.activity-actions{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 18px}
+.activity-actions .btn{flex:1 1 142px}
+.pano-copy>.recreated-panorama{width:100%;height:100%;object-fit:fill;display:block}
+.pano-credit{margin:8px 16px 12px;color:var(--ink2);font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pano-credit .btn{padding:5px 10px}
+.mv-frame{position:relative}
+#mvDemoCaption{margin:6px 18px;color:var(--ink2);font-size:14px}
+#cropStage{background-size:460% 100%;background-position:var(--scene-position,50%) 50%;background-repeat:repeat-x}
+#cropStage.viewing-angle video{visibility:hidden}
+#cropStage .off{pointer-events:none}
+#cropStage .off button{pointer-events:auto}
+.toast{white-space:normal;text-align:center;width:max-content;max-width:90%;font-size:15px;line-height:1.45}
+@media(max-width:360px){.home-paths .btn{font-size:14px}.memo-body,.create-hub{padding-left:12px;padding-right:12px}.record-link,.memo-list-item{padding:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

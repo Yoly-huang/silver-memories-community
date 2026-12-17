@@ -1,0 +1,61 @@
+.points-balance{margin-bottom:18px}
+.points-balance strong{font:700 36px/1.2 var(--serif);color:var(--red)}
+.points-offer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;padding:14px 16px;background:#fff4e6;border-color:#cfad8d}
+.points-offer-credits{display:block;font:700 23px/1.35 var(--serif);margin:0 0 3px}
+.points-offer-price{text-align:right;white-space:nowrap}
+.points-offer-price strong{display:block;color:var(--red);font:700 24px/1.35 var(--serif)}
+.points-offer-price small{font-size:14px;color:var(--ink2)}
+.added-content .facility-note{margin:8px 0}
+.facility-status{font-size:17px;color:var(--red);font-weight:650;margin:8px 0;line-height:1.5}
+.facility-status:empty{display:none}
+.points-history{padding:0;margin:0;list-style:none}
+.points-history li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+.capture-preview{position:relative;overflow:hidden;border-radius:12px;background:#2d2521;margin:0 0 12px}
+.capture-preview video{display:block;width:100%;max-height:360px;aspect-ratio:16 / 9;object-fit:contain}
+.capture-timer{position:absolute;left:10px;top:10px;padding:6px 9px;border-radius:8px;background:#78261e;color:#fff;font-weight:650;font-size:16px}
+.capture-buttons{display:grid;gap:9px;margin-top:12px}
+.capture-destination{margin:0 0 14px}
+.capture-destination .added-select select{margin-bottom:4px}
+.capture-destination p{margin:4px 0 0}
+.added-capture-entry{margin:12px 18px 0}
+.added-capture-entry button{display:flex;align-items:center;justify-content:center;gap:7px}
+.added-capture-entry svg{width:17px;height:17px;color:var(--red)}
+.added-event-actions{display:grid;gap:8px}
+
+.added-content{padding:0 18px 24px;color:var(--ink);font-size:16px;line-height:1.6}
+.added-content h2{font:700 19px/1.4 var(--serif);margin:16px 0 8px}
+.added-content p{overflow-wrap:anywhere}
+.added-content ol{padding-left:23px}
+.added-content li{padding-bottom:4px}
+.added-content .btn{font-size:16px}
+.added-meta,.added-intro{font-size:15px;color:var(--ink2)}
+.added-intro{margin:0 0 12px}
+.added-disclosure{margin-top:12px}
+.added-disclosure summary{min-height:44px;cursor:pointer;color:var(--red);font-weight:650}
+.added-label{display:block;margin:0 0 5px;font-weight:650}
+.added-select select{width:100%;min-height:46px;font:inherit;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:4px 8px;margin-bottom:12px}
+.added-card,.points-balance{padding:14px 16px}
+.added-card p,.points-balance p{margin:4px 0}
+.added-schedule-label{margin-top:15px}
+.added-timeline{margin-bottom:10px}
+.added-timeline-button{display:block;width:100%;padding:11px 13px;text-align:left;color:var(--ink);font:inherit;border:1px solid var(--line);cursor:pointer}
+.added-timeline-button b,.added-timeline-button small{display:block}
+.added-timeline-button b{font:700 16px/1.35 var(--serif)}
+.added-timeline-button small{color:var(--ink2);font-size:13px;margin-top:4px}
+#clubPeople:has(.member-directory){display:block;margin:0 18px 22px;padding:0}
+.member-directory{overflow:hidden}
+.member-directory>h2{font:700 17px/1.4 var(--serif);margin:0;padding:14px 15px 11px;border-bottom:1px solid var(--line)}
+.member-directory ul{margin:0;padding:0 15px;list-style:none}
+.member-intro-row{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:start;gap:10px;padding:13px 0}
+.member-intro-row+.member-intro-row{border-top:1px solid var(--line)}
+.member-intro-row .avatar{width:36px;height:36px;flex:none}
+.member-intro-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 8px}
+.member-intro-head h3{font:700 16px/1.4 var(--serif);margin:0}
+.member-intro-head span{font-size:13px;line-height:1.35;color:var(--red)}
+.member-intro-body p{font-size:15px;line-height:1.55;margin:4px 0 0;color:var(--ink2);overflow-wrap:anywhere}
+.classic-extra-story{display:block;width:calc(100% - 36px);color:inherit;text-align:left;font:inherit;cursor:pointer}
+.classic-extra-story strong,.classic-extra-story>span:last-child{display:block;margin-top:5px}
+.classic-extra-story>span:last-child{font-size:13px;color:var(--ink2)}
+.added-story-image{margin:0}
+.added-story-image img{width:100%;max-height:215px;object-fit:cover;border-radius:12px;display:block}
+.added-story-image figcaption{font-size:13px;color:var(--ink2)}
